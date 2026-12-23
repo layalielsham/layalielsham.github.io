@@ -8,6 +8,9 @@
 <meta name="theme-color" content="#4a0f12">
 <meta property="og:title" content="مطعم ليالي الشام | المنيو">
 <meta property="og:description" content="منيو ليالي الشام كامل بالأسعار، واطلب بضغطة واحدة.">
+<meta property="og:image" content="https://layalielsham.github.io/shawarma.jpg">
+<meta property="og:type" content="restaurant">
+<meta property="og:url" content="https://layalielsham.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%234a0f12'/%3E%3Cpath d='M32 12l4.6 12.2L49 29l-12.4 4.8L32 46l-4.6-12.2L15 29l12.4-4.8z' fill='%23d8b064'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -297,6 +300,53 @@ footer .fname{font-family:'Lalezar',cursive;font-size:1.5rem;color:#fff;margin:0
   .how .steps .rail{transform:scaleX(1)}
   .item.reveal{filter:none;opacity:1;transform:none}
 }
+
+/* ---------- section pages + hub + credit ---------- */
+.topnav{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 0 8px}
+.backlink{display:inline-flex;align-items:center;gap:4px;padding:8px 14px 8px 10px;border-radius:999px;font-weight:700;font-size:.84rem;color:var(--maroon);
+  background:linear-gradient(160deg,rgba(255,255,255,.9),rgba(255,248,236,.7));border:1px solid rgba(216,176,100,.55);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 6px 16px rgba(74,15,18,.08)}
+.backlink svg{width:16px;height:16px;fill:var(--orange)}
+.brandmark{font-family:'Lalezar',cursive;font-size:1rem;color:var(--maroon);opacity:.75;letter-spacing:.4px}
+
+.shero{position:relative;border-radius:22px;overflow:hidden;box-shadow:var(--shadow);margin:4px 0 16px;background:#2b1512}
+.shero img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+.shero .ov{position:absolute;inset:0;background:linear-gradient(180deg,rgba(43,21,18,.05) 22%,rgba(43,21,18,.55) 66%,rgba(43,21,18,.88) 100%)}
+.shero .t{position:absolute;inset-inline:18px;bottom:16px;color:#fff;z-index:2}
+.shero .t h1{font-family:'Lalezar',cursive;font-size:2.1rem;margin:0;line-height:1.15;text-shadow:0 2px 12px rgba(0,0,0,.5)}
+.shero .t p{margin:4px 0 0;font-size:.86rem;color:#f4e2c6}
+.shero .t .eyebrow{margin:0 0 2px;font-size:.72rem}
+
+.seclink{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:6px 0 26px;padding:12px 16px;border-radius:16px;
+  font-weight:700;font-size:.88rem;color:var(--maroon);
+  background:linear-gradient(160deg,rgba(255,248,234,.9),rgba(247,232,204,.8));border:1px solid rgba(216,176,100,.55);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 8px 20px rgba(74,15,18,.07)}
+.seclink svg{width:18px;height:18px;fill:var(--orange);flex:none}
+
+.ordrow{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 22px}
+.ordrow .btn{flex:1 1 auto;font-size:.9rem;padding:12px 14px}
+.ordrow .btn-ghost{color:var(--maroon);background:linear-gradient(160deg,rgba(255,255,255,.9),rgba(253,240,220,.75));
+  border:1px solid rgba(216,176,100,.6);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 8px 18px rgba(74,15,18,.08);direction:ltr}
+
+.sechub{margin:6px 0 22px}
+.sechub-sub{margin:-4px 2px 12px;font-size:.85rem;color:var(--muted);line-height:1.7}
+.sechub-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+.sechub-grid a{position:relative;display:block;border-radius:16px;overflow:hidden;box-shadow:0 8px 20px rgba(74,15,18,.12);background:#2b1512}
+.sechub-grid img{display:block;width:100%;height:104px;object-fit:cover;opacity:.92}
+.sechub-grid span{position:absolute;inset-inline:0;bottom:0;padding:8px 10px;font-weight:700;font-size:.85rem;color:#fff;
+  background:linear-gradient(180deg,rgba(43,21,18,0),rgba(43,21,18,.85));text-align:center}
+@media(min-width:560px){.sechub-grid{grid-template-columns:repeat(3,1fr)}}
+
+.creditbox{margin:8px 0 26px;padding:18px 16px;border-radius:20px;text-align:center;color:#f6e6cc;
+  background:linear-gradient(160deg,#4a0f12,#3a0b0e 65%,#2b070a);border:1px solid rgba(216,176,100,.45);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 14px 30px rgba(43,7,10,.28)}
+.creditbox .cb-lbl{margin:0;font-size:.78rem;letter-spacing:.12em;color:#d8b064}
+.creditbox .cb-name{margin:6px 0 2px;font-family:'Lalezar',cursive;font-size:1.7rem;color:#fff}
+.creditbox .cb-sub{margin:0 0 10px;font-size:.8rem;color:#e6cfae}
+.creditbox .cb-nums{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.creditbox .cb-nums a{direction:ltr;padding:8px 14px;border-radius:999px;font-weight:700;font-size:.9rem;color:#fff;
+  background:linear-gradient(160deg,rgba(216,176,100,.35),rgba(216,176,100,.12));border:1px solid rgba(216,176,100,.6)}
+
 </style>
 </head>
 <body>
@@ -360,27 +410,41 @@ footer .fname{font-family:'Lalezar',cursive;font-size:1.5rem;color:#fff;margin:0
       <div class="step"><span class="n">3</span><b>ابعت</b> والرسالة جاهزة</div>
     </div>
   </div>
+  <section class="sechub" aria-label="صفحات الأقسام">
+    <div class="sec-head"><span class="dot"></span><h2>كل قسم في صفحة</h2><span class="line"></span></div>
+    <p class="sechub-sub">صفحة مستقلة لكل قسم بصورته وأسعاره — جاهزة للنشر على فيسبوك.</p>
+    <div class="sechub-grid">
+      <a href="shawarma.html"><img src="shawarma.jpg" alt="الشاورما" loading="lazy" decoding="async"><span>الشاورما</span></a>
+      <a href="broast.html"><img src="broast.jpg" alt="البروست" loading="lazy" decoding="async"><span>البروست</span></a>
+      <a href="wagabat.html"><img src="wagabat.jpg" alt="الوجبات" loading="lazy" decoding="async"><span>الوجبات</span></a>
+      <a href="sawani.html"><img src="sawani.jpg" alt="الصواني" loading="lazy" decoding="async"><span>الصواني</span></a>
+      <a href="souri.html"><img src="souri.jpg" alt="سوري" loading="lazy" decoding="async"><span>سوري</span></a>
+      <a href="crepe.html"><img src="ghareeb.jpg" alt="الكريب" loading="lazy" decoding="async"><span>الكريب</span></a>
+      <a href="salads.html"><img src="salads.jpg" alt="السلطات والإضافات" loading="lazy" decoding="async"><span>السلطات والإضافات</span></a>
+    </div>
+  </section>
   <section class="section" id="shawarma">
     <div class="ph">
-      <img src="shawarma.jpg" alt="شاورما فراخ من ليالي الشام" width="866" height="1000" loading="lazy" decoding="async" style="object-position:center 45%">
+      <img src="shawarma.jpg" alt="شاورما فراخ من ليالي الشام" width="866" height="1000" loading="lazy" decoding="async" style="object-position:center 45%;aspect-ratio:4/3">
       <div class="glass"><span class="dot"></span><h2>الشاورما</h2><span class="line"></span></div>
     </div>
     <div class="card">
-      <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D9%83%D8%A7%D9%8A%D8%B2%D8%B1%20%D8%B4%D8%A7%D9%88%D8%B1%D9%85%D8%A7%20%E2%80%94%2025%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب كايزر شاورما بـ25 جنيه"><span class="body"><span class="name">كايزر شاورما</span></span><span class="price">25<small>جنيه</small></span></a>
-      <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D9%81%D8%B1%D9%86%D8%B3%D8%A7%D9%88%D9%8A%20%D8%B4%D8%A7%D9%88%D8%B1%D9%85%D8%A7%20%E2%80%94%2055%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب فرنساوي شاورما بـ55 جنيه"><span class="body"><span class="name">فرنساوي شاورما</span></span><span class="price">55<small>جنيه</small></span></a>
-      <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D8%B2%D9%86%D8%AC%D8%B1%20%D9%83%D8%A7%D9%8A%D8%B2%D8%B1%20%E2%80%94%2050%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب زنجر كايزر بـ50 جنيه"><span class="body"><span class="name">زنجر كايزر</span></span><span class="price">50<small>جنيه</small></span></a>
+      <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D9%83%D9%8A%D8%B1%D8%B2%20%D8%B4%D8%A7%D9%88%D8%B1%D9%85%D8%A7%20%E2%80%94%2040%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب كيرز شاورما بـ40 جنيه"><span class="body"><span class="name">كيرز شاورما</span></span><span class="price">40<small>جنيه</small></span></a>
+      <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D9%81%D8%B1%D9%86%D8%B3%D8%A7%D9%88%D9%8A%20%D8%B4%D8%A7%D9%88%D8%B1%D9%85%D8%A7%20%E2%80%94%2060%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب فرنساوي شاورما بـ60 جنيه"><span class="body"><span class="name">فرنساوي شاورما</span></span><span class="price">60<small>جنيه</small></span></a>
+      <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D8%B2%D9%86%D8%AC%D8%B1%20%D9%83%D9%8A%D8%B1%D8%B2%20%E2%80%94%2050%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب زنجر كيرز بـ50 جنيه"><span class="body"><span class="name">زنجر كيرز</span></span><span class="price">50<small>جنيه</small></span></a>
       <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D8%B4%D9%8A%D8%B4%20%D8%B7%D8%A7%D9%88%D9%88%D9%82%20%D8%B3%D9%88%D8%B1%D9%8A%20%E2%80%94%2065%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب شيش طاووق سوري بـ65 جنيه"><span class="body"><span class="name">شيش طاووق سوري</span></span><span class="price">65<small>جنيه</small></span></a>
       <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D8%B5%D8%A7%D8%B1%D9%88%D8%AE%20%D8%B4%D8%A7%D9%88%D8%B1%D9%85%D8%A7%20%E2%80%94%2070%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب صاروخ شاورما بـ70 جنيه"><span class="body"><span class="name">صاروخ شاورما</span></span><span class="price">70<small>جنيه</small></span></a>
       <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D8%B5%D8%A7%D8%B1%D9%88%D8%AE%20%D9%88%D8%B3%D8%B7%20%D8%B4%D8%A7%D9%88%D8%B1%D9%85%D8%A7%20%E2%80%94%2055%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب صاروخ وسط شاورما بـ55 جنيه"><span class="body"><span class="name">صاروخ وسط شاورما</span></span><span class="price">55<small>جنيه</small></span></a>
-      <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D8%B5%D8%A7%D8%B1%D9%88%D8%AE%20%D8%B3%D9%88%D8%B1%D9%8A%20%E2%80%94%2035%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب صاروخ سوري بـ35 جنيه"><span class="body"><span class="name">صاروخ سوري</span></span><span class="price">35<small>جنيه</small></span></a>
+      <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D8%B4%D9%8A%D8%B4%20%D8%B7%D8%A7%D9%88%D9%88%D9%82%20%D9%81%D8%B1%D9%86%D8%B3%D8%A7%D9%88%D9%8A%20%E2%80%94%2070%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب شيش طاووق فرنساوي بـ70 جنيه"><span class="body"><span class="name">شيش طاووق فرنساوي</span></span><span class="price">70<small>جنيه</small></span></a>
       <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D8%B2%D9%86%D8%AC%D8%B1%20%D9%81%D8%B1%D9%86%D8%B3%D8%A7%D9%88%D9%8A%20%E2%80%94%2060%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب زنجر فرنساوي بـ60 جنيه"><span class="body"><span class="name">زنجر فرنساوي</span></span><span class="price">60<small>جنيه</small></span></a>
-      <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D8%B2%D9%86%D8%AC%D8%B1%20%D8%B3%D9%88%D8%B1%D9%8A%20%E2%80%94%2050%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب زنجر سوري بـ50 جنيه"><span class="body"><span class="name">زنجر سوري</span></span><span class="price">50<small>جنيه</small></span></a>
+      <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D8%B2%D9%86%D8%AC%D8%B1%20%D8%B3%D9%88%D8%B1%D9%8A%20%E2%80%94%2055%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب زنجر سوري بـ55 جنيه"><span class="body"><span class="name">زنجر سوري</span></span><span class="price">55<small>جنيه</small></span></a>
       <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D8%B2%D9%86%D8%AC%D8%B1%20%D8%B9%D9%84%D9%89%20%D8%B4%D8%A7%D9%88%D8%B1%D9%85%D8%A7%20%E2%80%94%2080%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب زنجر على شاورما بـ80 جنيه"><span class="body"><span class="name">زنجر على شاورما</span></span><span class="price">80<small>جنيه</small></span></a>
     </div>
+    <a class="seclink" href="shawarma.html"><span>الشاورما في صفحة لوحدها</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 5.3a1 1 0 0 1 0 1.4L9.4 12l5.3 5.3a1 1 0 1 1-1.4 1.4l-6-6a1 1 0 0 1 0-1.4l6-6a1 1 0 0 1 1.4 0z"/></svg></a>
   </section>
   <section class="section" id="broast">
     <div class="ph">
-      <img src="broast.jpg" alt="قطع بروست مقرمشة" width="751" height="1000" loading="lazy" decoding="async" style="object-position:center 45%">
+      <img src="broast.jpg" alt="قطع بروست مقرمشة" width="751" height="1000" loading="lazy" decoding="async" style="object-position:center 45%;aspect-ratio:4/3">
       <div class="glass"><span class="dot"></span><h2>البروست</h2><span class="line"></span></div>
     </div>
     <div class="card">
@@ -394,34 +458,39 @@ footer .fname{font-family:'Lalezar',cursive;font-size:1.5rem;color:#fff;margin:0
       <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%2015%20%D9%82%D8%B7%D8%B9%20%D8%A8%D8%B1%D9%88%D8%B3%D8%AA%20%E2%80%94%20650%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب 15 قطع بروست بـ650 جنيه"><span class="body"><span class="name">15 قطع بروست</span></span><span class="price">650<small>جنيه</small></span></a>
       <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D9%88%D8%AC%D8%A8%D8%A9%20%D8%A7%D9%84%D8%A3%D8%B7%D9%81%D8%A7%D9%84%20%E2%80%94%2050%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب وجبة الأطفال بـ50 جنيه"><span class="body"><span class="name">وجبة الأطفال</span></span><span class="price">50<small>جنيه</small></span></a>
     </div>
+    <a class="seclink" href="broast.html"><span>البروست في صفحة لوحدها</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 5.3a1 1 0 0 1 0 1.4L9.4 12l5.3 5.3a1 1 0 1 1-1.4 1.4l-6-6a1 1 0 0 1 0-1.4l6-6a1 1 0 0 1 1.4 0z"/></svg></a>
   </section>
   <section class="section" id="wagabat">
     <div class="ph">
-      <img src="wagabat.jpg" alt="وجبة زنجر بالبطاطس" width="750" height="1000" loading="lazy" decoding="async" style="object-position:center 72%">
+      <img src="wagabat.jpg" alt="وجبة زنجر بالبطاطس" width="750" height="1000" loading="lazy" decoding="async" style="object-position:center 72%;aspect-ratio:4/3">
       <div class="glass"><span class="dot"></span><h2>الوجبات</h2><span class="line"></span></div>
     </div>
     <div class="card">
       <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D9%88%D8%AC%D8%A8%D8%A9%20%D8%B2%D9%86%D8%AC%D8%B1%20%E2%80%94%2090%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب وجبة زنجر بـ90 جنيه"><span class="body"><span class="name">وجبة زنجر</span></span><span class="price">90<small>جنيه</small></span></a>
       <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D9%88%D8%AC%D8%A8%D8%A9%20%D8%B4%D9%8A%D8%B4%20%E2%80%94%2090%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب وجبة شيش بـ90 جنيه"><span class="body"><span class="name">وجبة شيش</span></span><span class="price">90<small>جنيه</small></span></a>
-      <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D9%88%D8%AC%D8%A8%D8%A9%20%D8%B9%D9%84%D9%8A%D9%84%D9%8A%20%D8%B4%D8%A7%D9%88%D8%B1%D9%85%D8%A7%20%E2%80%94%20120%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب وجبة عليلي شاورما بـ120 جنيه"><span class="body"><span class="name">وجبة عليلي شاورما</span></span><span class="price">120<small>جنيه</small></span></a>
+      <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D9%88%D8%AC%D8%A8%D8%A9%20%D8%B4%D8%A7%D9%88%D8%B1%D9%85%D8%A7%20%D8%B9%D8%B1%D8%A8%D9%8A%20%E2%80%94%20110%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب وجبة شاورما عربي بـ110 جنيه"><span class="body"><span class="name">وجبة شاورما عربي</span></span><span class="price">110<small>جنيه</small></span></a>
       <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D9%81%D8%AA%D8%A9%20%D8%B4%D8%A7%D9%88%D8%B1%D9%85%D8%A7%20%E2%80%94%20100%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب فتة شاورما بـ100 جنيه"><span class="body"><span class="name">فتة شاورما</span></span><span class="price">100<small>جنيه</small></span></a>
       <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D9%81%D8%AA%D8%A9%20%D8%B4%D8%A7%D9%88%D8%B1%D9%85%D8%A7%20%D9%83%D8%A8%D9%8A%D8%B1%20%E2%80%94%20120%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب فتة شاورما كبير بـ120 جنيه"><span class="body"><span class="name">فتة شاورما كبير</span></span><span class="price">120<small>جنيه</small></span></a>
       <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D9%88%D8%AC%D8%A8%D8%A9%20%D8%B2%D9%86%D8%AC%D8%B1%20%2B%20%D8%A7%D8%B1%D8%B2%20%2B%20%D8%A8%D8%B7%D8%A7%D8%B7%D8%B3%20%E2%80%94%20130%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب وجبة زنجر + ارز + بطاطس بـ130 جنيه"><span class="body"><span class="name">وجبة زنجر + ارز + بطاطس</span></span><span class="price">130<small>جنيه</small></span></a>
       <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D9%81%D8%AA%D8%A9%20%D9%85%D9%83%D8%B3%20%D8%B2%D9%86%D8%AC%D8%B1%20%D8%B4%D8%A7%D9%88%D8%B1%D9%85%D8%A7%20%E2%80%94%20120%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب فتة مكس زنجر شاورما بـ120 جنيه"><span class="body"><span class="name">فتة مكس زنجر شاورما</span></span><span class="price">120<small>جنيه</small></span></a>
-      <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D9%88%D8%AC%D8%A8%D8%A9%20%D8%B9%D9%84%D9%8A%D9%84%D9%8A%20%D8%AF%D8%A8%D9%84%20%E2%80%94%20150%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب وجبة عليلي دبل بـ150 جنيه"><span class="body"><span class="name">وجبة عليلي دبل</span></span><span class="price">150<small>جنيه</small></span></a>
-      <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D9%88%D8%AC%D8%A8%D8%A9%20%D8%B1%D9%8A%D8%B2%D9%88%20%E2%80%94%2080%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب وجبة ريزو بـ80 جنيه"><span class="body"><span class="name">وجبة ريزو</span></span><span class="price">80<small>جنيه</small></span></a>
+      <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D9%88%D8%AC%D8%A8%D8%A9%20%D8%B4%D8%A7%D9%88%D8%B1%D9%85%D8%A7%20%D8%B9%D8%B1%D8%A8%D9%8A%20%D8%AF%D8%A7%D8%A8%D9%84%20%E2%80%94%20150%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب وجبة شاورما عربي دابل بـ150 جنيه"><span class="body"><span class="name">وجبة شاورما عربي دابل</span></span><span class="price">150<small>جنيه</small></span></a>
     </div>
+    <a class="seclink" href="wagabat.html"><span>الوجبات في صفحة لوحدها</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 5.3a1 1 0 0 1 0 1.4L9.4 12l5.3 5.3a1 1 0 1 1-1.4 1.4l-6-6a1 1 0 0 1 0-1.4l6-6a1 1 0 0 1 1.4 0z"/></svg></a>
   </section>
   <section class="section" id="sawani">
-    <div class="sec-head"><span class="dot"></span><h2>الصواني</h2><span class="line"></span></div>
+    <div class="ph">
+      <img src="sawani.jpg" alt="صينية ليالي الشام" width="1000" height="556" loading="lazy" decoding="async" style="object-position:center;aspect-ratio:16/9">
+      <div class="glass"><span class="dot"></span><h2>الصواني</h2><span class="line"></span></div>
+    </div>
     <div class="card tray">
       <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D8%B5%D9%8A%D9%86%D9%8A%D8%A9%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%20%E2%80%94%20500%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب صينية ليالي الشام بـ500 جنيه"><span class="body"><span class="name">صينية ليالي الشام</span><span class="desc">4 قطع بروست + 2 صاروخ شاورما + 4 قطع زنجر + بطاطس</span></span><span class="price">500<small>جنيه</small></span></a>
       <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D8%B5%D9%8A%D9%86%D9%8A%D8%A9%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%20%D8%A7%D9%84%D8%B9%D8%A7%D8%A6%D9%84%D9%8A%D8%A9%20%E2%80%94%20750%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب صينية ليالي الشام العائلية بـ750 جنيه"><span class="body"><span class="name">صينية ليالي الشام العائلية</span><span class="desc">6 قطع بروست + 3 صاروخ شاورما + 6 قطع زنجر + بطاطس</span></span><span class="price">750<small>جنيه</small></span></a>
     </div>
+    <a class="seclink" href="sawani.html"><span>الصواني في صفحة لوحدها</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 5.3a1 1 0 0 1 0 1.4L9.4 12l5.3 5.3a1 1 0 1 1-1.4 1.4l-6-6a1 1 0 0 1 0-1.4l6-6a1 1 0 0 1 1.4 0z"/></svg></a>
   </section>
   <section class="section" id="souri">
     <div class="ph">
-      <img src="souri.jpg" alt="سوري مشوي في الصندوق" width="664" height="665" loading="lazy" decoding="async" style="object-position:center">
+      <img src="souri.jpg" alt="سوري مشوي في الصندوق" width="664" height="665" loading="lazy" decoding="async" style="object-position:center;aspect-ratio:4/3">
       <div class="glass"><span class="dot"></span><h2>سوري</h2><span class="line"></span></div>
     </div>
     <div class="card">
@@ -431,31 +500,37 @@ footer .fname{font-family:'Lalezar',cursive;font-size:1.5rem;color:#fff;margin:0
       <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D8%B3%D9%88%D8%B1%D9%8A%20%D9%83%D8%A8%D8%AF%D8%A9%20%E2%80%94%2030%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب سوري كبدة بـ30 جنيه"><span class="body"><span class="name">سوري كبدة</span></span><span class="price">30<small>جنيه</small></span></a>
       <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D8%B3%D9%88%D8%B1%D9%8A%20%D8%A8%D8%B1%D8%AC%D8%B1%20%E2%80%94%2030%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب سوري برجر بـ30 جنيه"><span class="body"><span class="name">سوري برجر</span></span><span class="price">30<small>جنيه</small></span></a>
       <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D8%A7%D9%8A%20%D8%A7%D8%B6%D8%A7%D9%81%D8%A7%D8%AA%20%D9%85%D9%88%D8%AA%D8%B2%D8%B1%D9%8A%D9%84%D8%A7%20%E2%80%94%2010%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب اي اضافات موتزريلا بـ10 جنيه"><span class="body"><span class="name">اي اضافات موتزريلا</span></span><span class="price">10<small>جنيه</small></span></a>
+      <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D9%88%D8%AC%D8%A8%D8%A9%20%D8%B4%D8%A7%D9%88%D8%B1%D9%85%D8%A7%20%D8%B9%D8%A7%D8%A6%D9%84%D9%8A%20%E2%80%94%20350%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب وجبة شاورما عائلي بـ350 جنيه"><span class="body"><span class="name">وجبة شاورما عائلي</span></span><span class="price">350<small>جنيه</small></span></a>
     </div>
+    <a class="seclink" href="souri.html"><span>سوري في صفحة لوحدها</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 5.3a1 1 0 0 1 0 1.4L9.4 12l5.3 5.3a1 1 0 1 1-1.4 1.4l-6-6a1 1 0 0 1 0-1.4l6-6a1 1 0 0 1 1.4 0z"/></svg></a>
   </section>
   <section class="section" id="ghareeb">
     <div class="ph">
-      <img src="ghareeb.jpg" alt="كريب بالجبنة واللحمة على الصاج" width="745" height="1000" loading="lazy" decoding="async" style="object-position:center 50%">
+      <img src="ghareeb.jpg" alt="كريب بالجبنة واللحمة على الصاج" width="745" height="1000" loading="lazy" decoding="async" style="object-position:center 50%;aspect-ratio:4/3">
       <div class="glass"><span class="dot"></span><h2>الكريب</h2><span class="line"></span></div>
     </div>
     <div class="card">
-      <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D8%B4%D8%A7%D9%88%D8%B1%D9%85%D8%A7%20%D9%81%D8%B1%D8%A7%D8%AE%20%E2%80%94%2080%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب شاورما فراخ بـ80 جنيه"><span class="body"><span class="name">شاورما فراخ</span></span><span class="price">80<small>جنيه</small></span></a>
-      <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D9%83%D8%B1%D9%8A%D8%A8%20%D8%A8%D8%A7%D9%86%D9%8A%D9%87%20%E2%80%94%2050%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب كريب بانيه بـ50 جنيه"><span class="body"><span class="name">كريب بانيه</span></span><span class="price">50<small>جنيه</small></span></a>
+      <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D9%83%D8%B1%D9%8A%D8%A8%20%D8%B4%D8%A7%D9%88%D8%B1%D9%85%D8%A7%20%E2%80%94%2080%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب كريب شاورما بـ80 جنيه"><span class="body"><span class="name">كريب شاورما</span></span><span class="price">80<small>جنيه</small></span></a>
+      <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D9%83%D8%B1%D9%8A%D8%A8%20%D8%A8%D8%A7%D9%86%D9%8A%D9%87%20%E2%80%94%2070%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب كريب بانيه بـ70 جنيه"><span class="body"><span class="name">كريب بانيه</span></span><span class="price">70<small>جنيه</small></span></a>
       <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D9%83%D8%B1%D9%8A%D8%A8%20%D8%A8%D8%B1%D8%AC%D8%B1%20%E2%80%94%2060%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب كريب برجر بـ60 جنيه"><span class="body"><span class="name">كريب برجر</span></span><span class="price">60<small>جنيه</small></span></a>
       <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D9%83%D8%B1%D9%8A%D8%A8%20%D8%B3%D8%AC%D9%82%20%E2%80%94%2060%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب كريب سجق بـ60 جنيه"><span class="body"><span class="name">كريب سجق</span></span><span class="price">60<small>جنيه</small></span></a>
       <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D9%83%D8%B1%D9%8A%D8%A8%20%D9%83%D9%81%D8%AA%D8%A9%20%E2%80%94%2060%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب كريب كفتة بـ60 جنيه"><span class="body"><span class="name">كريب كفتة</span></span><span class="price">60<small>جنيه</small></span></a>
       <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D9%83%D8%B1%D9%8A%D8%A8%20%D8%B2%D9%86%D8%AC%D8%B1%20%E2%80%94%2070%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب كريب زنجر بـ70 جنيه"><span class="body"><span class="name">كريب زنجر</span></span><span class="price">70<small>جنيه</small></span></a>
       <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D9%83%D8%B1%D9%8A%D8%A8%20%D8%A7%D8%B3%D8%AA%D8%B1%D8%A8%D8%B3%20%E2%80%94%2070%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب كريب استربس بـ70 جنيه"><span class="body"><span class="name">كريب استربس</span></span><span class="price">70<small>جنيه</small></span></a>
-      <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D9%83%D8%B1%D9%8A%D8%A8%20%D9%85%D9%83%D8%B3%20%D8%AC%D8%A8%D9%86%20%E2%80%94%2060%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب كريب مكس جبن بـ60 جنيه"><span class="body"><span class="name">كريب مكس جبن</span></span><span class="price">60<small>جنيه</small></span></a>
+      <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D9%83%D8%B1%D9%8A%D8%A8%20%D9%85%D9%83%D8%B3%20%D8%AC%D8%A8%D9%86%20%E2%80%94%2050%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب كريب مكس جبن بـ50 جنيه"><span class="body"><span class="name">كريب مكس جبن</span></span><span class="price">50<small>جنيه</small></span></a>
       <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D9%83%D8%B1%D9%8A%D8%A8%20%D9%81%D8%A7%D9%87%D9%8A%D8%AA%D8%A7%20%E2%80%94%2070%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب كريب فاهيتا بـ70 جنيه"><span class="body"><span class="name">كريب فاهيتا</span></span><span class="price">70<small>جنيه</small></span></a>
       <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D9%83%D8%B1%D9%8A%D8%A8%20%D8%B4%D9%8A%D8%B4%20%E2%80%94%2080%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب كريب شيش بـ80 جنيه"><span class="body"><span class="name">كريب شيش</span></span><span class="price">80<small>جنيه</small></span></a>
       <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D9%83%D8%B1%D9%8A%D8%A8%20%D9%85%D9%83%D8%B3%20%D9%81%D8%B1%D8%A7%D8%AE%20%E2%80%94%2080%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب كريب مكس فراخ بـ80 جنيه"><span class="body"><span class="name">كريب مكس فراخ</span></span><span class="price">80<small>جنيه</small></span></a>
       <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D9%83%D8%B1%D9%8A%D8%A8%20%D9%85%D9%83%D8%B3%20%D9%84%D8%AD%D9%88%D9%85%20%E2%80%94%2080%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب كريب مكس لحوم بـ80 جنيه"><span class="body"><span class="name">كريب مكس لحوم</span></span><span class="price">80<small>جنيه</small></span></a>
       <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D9%83%D8%B1%D9%8A%D8%A8%20%D8%A8%D8%B7%D8%A7%D8%B7%D8%B3%20%E2%80%94%2040%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب كريب بطاطس بـ40 جنيه"><span class="body"><span class="name">كريب بطاطس</span></span><span class="price">40<small>جنيه</small></span></a>
     </div>
+    <a class="seclink" href="crepe.html"><span>الكريب في صفحة لوحدها</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 5.3a1 1 0 0 1 0 1.4L9.4 12l5.3 5.3a1 1 0 1 1-1.4 1.4l-6-6a1 1 0 0 1 0-1.4l6-6a1 1 0 0 1 1.4 0z"/></svg></a>
   </section>
   <section class="section" id="salads">
-    <div class="sec-head"><span class="dot"></span><h2>السلطات والإضافات</h2><span class="line"></span></div>
+    <div class="ph">
+      <img src="salads.jpg" alt="بطاطس وصلصات ومخلل" width="1000" height="640" loading="lazy" decoding="async" style="object-position:center;aspect-ratio:16/9">
+      <div class="glass"><span class="dot"></span><h2>السلطات والإضافات</h2><span class="line"></span></div>
+    </div>
     <div class="card">
       <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D8%AA%D9%88%D9%85%D9%8A%D8%A9%20%E2%80%94%2010%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب تومية بـ10 جنيه"><span class="body"><span class="name">تومية</span></span><span class="price">10<small>جنيه</small></span></a>
       <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D9%83%D8%A7%D8%AA%D8%B4%D8%A8%20%E2%80%94%2010%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب كاتشب بـ10 جنيه"><span class="body"><span class="name">كاتشب</span></span><span class="price">10<small>جنيه</small></span></a>
@@ -464,9 +539,10 @@ footer .fname{font-family:'Lalezar',cursive;font-size:1.5rem;color:#fff;margin:0
       <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D8%A8%D8%B7%D8%A7%D8%B7%D8%B3%20%D9%83%D8%A8%D9%8A%D8%B1%20%E2%80%94%2020%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب بطاطس كبير بـ20 جنيه"><span class="body"><span class="name">بطاطس كبير</span></span><span class="price">20<small>جنيه</small></span></a>
       <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D8%A7%D8%B1%D8%B2%20%E2%80%94%2020%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب ارز بـ20 جنيه"><span class="body"><span class="name">ارز</span></span><span class="price">20<small>جنيه</small></span></a>
       <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D9%85%D8%AE%D9%84%D9%84%20%E2%80%94%2010%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب مخلل بـ10 جنيه"><span class="body"><span class="name">مخلل</span></span><span class="price">10<small>جنيه</small></span></a>
-      <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D8%B5%D9%84%D8%B5%D8%A9%20%E2%80%94%2010%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب صلصة بـ10 جنيه"><span class="body"><span class="name">صلصة</span></span><span class="price">10<small>جنيه</small></span></a>
+      <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D8%B5%D9%84%D8%B5%D8%A9%20%D8%AC%D8%B2%D9%8A%D8%B1%D8%A9%20%E2%80%94%2010%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب صلصة جزيرة بـ10 جنيه"><span class="body"><span class="name">صلصة جزيرة</span></span><span class="price">10<small>جنيه</small></span></a>
       <a class="item" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85%3A%20%D8%A8%D9%8A%D8%A8%D8%B3%D9%8A%20%E2%80%94%2020%20%D8%AC%D9%86%D9%8A%D9%87" target="_blank" rel="noopener" aria-label="اطلب بيبسي بـ20 جنيه"><span class="body"><span class="name">بيبسي</span></span><span class="price">20<small>جنيه</small></span></a>
     </div>
+    <a class="seclink" href="salads.html"><span>السلطات والإضافات في صفحة لوحدها</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 5.3a1 1 0 0 1 0 1.4L9.4 12l5.3 5.3a1 1 0 1 1-1.4 1.4l-6-6a1 1 0 0 1 0-1.4l6-6a1 1 0 0 1 1.4 0z"/></svg></a>
   </section>
   <section class="section info" id="arqam">
     <div class="sec-head"><span class="dot"></span><h2>المنيو بالأرقام</h2><span class="line"></span></div>
@@ -479,9 +555,9 @@ footer .fname{font-family:'Lalezar',cursive;font-size:1.5rem;color:#fff;margin:0
     <div class="bars"><h4>عدد الأصناف في كل قسم</h4>
       <div class="bar"><span class="bl">الشاورما</span><span class="track"><i class="fill" style="width:77%"></i></span><b data-count="10">10</b></div>
       <div class="bar"><span class="bl">البروست</span><span class="track"><i class="fill" style="width:69%"></i></span><b data-count="9">9</b></div>
-      <div class="bar"><span class="bl">الوجبات</span><span class="track"><i class="fill" style="width:69%"></i></span><b data-count="9">9</b></div>
+      <div class="bar"><span class="bl">الوجبات</span><span class="track"><i class="fill" style="width:62%"></i></span><b data-count="8">8</b></div>
       <div class="bar"><span class="bl">الصواني</span><span class="track"><i class="fill" style="width:15%"></i></span><b data-count="2">2</b></div>
-      <div class="bar"><span class="bl">سوري</span><span class="track"><i class="fill" style="width:46%"></i></span><b data-count="6">6</b></div>
+      <div class="bar"><span class="bl">سوري</span><span class="track"><i class="fill" style="width:54%"></i></span><b data-count="7">7</b></div>
       <div class="bar"><span class="bl">الكريب</span><span class="track"><i class="fill" style="width:100%"></i></span><b data-count="13">13</b></div>
       <div class="bar"><span class="bl">السلطات والإضافات</span><span class="track"><i class="fill" style="width:69%"></i></span><b data-count="9">9</b></div>
     </div>
@@ -490,6 +566,12 @@ footer .fname{font-family:'Lalezar',cursive;font-size:1.5rem;color:#fff;margin:0
       <div class="pan"><div class="top"><b>صينية ليالي الشام العائلية</b><span class="pp">750<small>جنيه</small></span></div><p>6 قطع بروست + 3 صاروخ شاورما + 6 قطع زنجر + بطاطس</p></div>
     </div>
     <div class="deli"><span class="dl">للديليفري</span><a href="tel:01133296131"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.2 1.1L6.6 10.8z"/></svg> 01133296131</a><a href="tel:01150473691"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8c1.4 2.8 3.8 5.2 6.6 6.6l2.2-2.2c.3-.3.7-.4 1.1-.2 1.2.4 2.5.6 3.8.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.6.6 3.8.1.4 0 .8-.2 1.1L6.6 10.8z"/></svg> 01150473691</a></div>
+  </section>
+  <section class="creditbox" aria-label="تصميم وبرمجة">
+    <p class="cb-lbl">تصميم وبرمجة المنيو والموقع</p>
+    <p class="cb-name">Art Shot</p>
+    <p class="cb-sub">دعاية وإعلان · مواقع · مطبوعات</p>
+    <div class="cb-nums"><a href="tel:01113825643">01113825643</a><a href="tel:01226993212">01226993212</a></div>
   </section>
 </main>
 
