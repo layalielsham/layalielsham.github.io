@@ -86,10 +86,10 @@ a{color:inherit;text-decoration:none}
   font-size:clamp(2.6rem,11vw,4.2rem);line-height:1.25;margin:0;color:#fff;text-shadow:0 4px 18px rgba(0,0,0,.45)}
 .logo .tw{color:#fff}
 .logo .tw span{color:var(--gold)}
-.logo .tw{display:inline-block;animation:typewipe 16s cubic-bezier(.45,0,.25,1) infinite;will-change:clip-path}
+.logo .tw{display:inline-block}
 @keyframes typewipe{0%,4%{clip-path:inset(0 0 0 100%)}30%,46%{clip-path:inset(0 0 0 0)}
   62%,100%{clip-path:inset(0 0 0 100%)}}
-.logo .caret{position:absolute;top:12%;height:76%;width:3px;border-radius:3px;
+.logo .caret{display:none;position:absolute;top:12%;height:76%;width:3px;border-radius:3px;
   background:linear-gradient(180deg,rgba(216,176,100,0),var(--gold) 40%,var(--gold) 60%,rgba(216,176,100,0));
   box-shadow:0 0 10px rgba(216,176,100,.75);animation:caret 16s cubic-bezier(.45,0,.25,1) infinite}
 @keyframes caret{0%,4%{left:100%;opacity:0}7%{left:100%;opacity:1}30%,46%{left:0;opacity:1}
@@ -412,7 +412,6 @@ footer .fname{font-family:'Lalezar',cursive;font-size:1.5rem;color:#fff;margin:0
   </div>
   <section class="sechub" aria-label="صفحات الأقسام">
     <div class="sec-head"><span class="dot"></span><h2>كل قسم في صفحة</h2><span class="line"></span></div>
-    <p class="sechub-sub">صفحة مستقلة لكل قسم بصورته وأسعاره — جاهزة للنشر على فيسبوك.</p>
     <div class="sechub-grid">
       <a href="shawarma.html"><img src="shawarma.jpg" alt="الشاورما" loading="lazy" decoding="async"><span>الشاورما</span></a>
       <a href="broast.html"><img src="broast.jpg" alt="البروست" loading="lazy" decoding="async"><span>البروست</span></a>
