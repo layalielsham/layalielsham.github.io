@@ -431,6 +431,16 @@ footer .fname{font-family:'Lalezar',cursive;font-size:1.5rem;color:#fff;margin:0
   backdrop-filter:blur(8px);color:#f6dcae;font-size:11.5px;font-weight:900;border:1px solid rgba(216,176,100,.5)}
 .shot .zoom svg{width:13px;height:13px;fill:#f6dcae}
 .poster{margin-top:16px}
+.ny-count{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px 10px;
+  margin:16px 0 0;padding:13px 18px;border-radius:18px;text-align:center;
+  background:linear-gradient(135deg,rgba(217,116,28,.16),rgba(216,176,100,.24));
+  border:1.5px solid rgba(217,116,28,.55);box-shadow:0 12px 26px rgba(74,15,18,.12)}
+.ny-count .cc-ic{width:22px;height:22px;display:grid;place-items:center;flex:none}
+.ny-count .cc-ic svg{width:19px;height:19px;fill:none;stroke:#b4560f;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.ny-count .cc-lbl{font-size:13px;font-weight:900;color:#7a3c0c}
+.ny-count .cc-val{font-family:'Lalezar';font-weight:400;font-size:clamp(19px,5.4vw,24px);color:var(--maroon);line-height:1.2}
+.ny-count.ended{background:rgba(74,15,18,.08);border-color:rgba(74,15,18,.35)}
+.ny-count.ended .cc-val{font-family:'Cairo';font-weight:900;font-size:16px;color:var(--maroon)}
 .cb-fb{animation:fbglow 3.4s ease-in-out infinite}
 @keyframes fbglow{
   0%,100%{opacity:.72;transform:scale(1);box-shadow:0 0 0 0 rgba(216,176,100,0)}
@@ -506,6 +516,11 @@ footer .fname{font-family:'Lalezar',cursive;font-size:1.5rem;color:#fff;margin:0
       <p class="sub">عرض بروست وعرض شاورما من ليالي الشام</p>
     </div>
   </header>
+  <div class="ny-count" id="ny-count" role="timer" aria-live="polite">
+    <span class="cc-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5v5l3.2 2"/></svg></span>
+    <span class="cc-lbl">باقي على نهاية العرض</span>
+    <span class="cc-val" id="ny-count-v">—</span>
+  </div>
   <a class="shot poster" href="ny-offer-final.jpg" target="_blank" rel="noopener" data-lbx aria-label="تكبير بوستر عروض راس السنة">
     <img src="ny-offer-final.jpg" alt="بوستر عروض راس السنة من مطعم ليالي الشام - عرض بروست وعرض شاورما" width="1080" height="1080" decoding="async">
     <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.8l-.3-.3a6.5 6.5 0 1 0-.7.7l.3.3v.8l5 5 1.5-1.5-5-5zm-6 0A4.5 4.5 0 1 1 14 9.5 4.5 4.5 0 0 1 9.5 14z"/><path d="M10 7h-1v2H7v1h2v2h1v-2h2V9h-2z"/></svg> اضغط للتكبير</span>
@@ -666,6 +681,22 @@ footer .fname{font-family:'Lalezar',cursive;font-size:1.5rem;color:#fff;margin:0
   lb.addEventListener('click', close);
   document.getElementById('lbx-x').addEventListener('click', function(e){e.stopPropagation(); close();});
   document.addEventListener('keydown', function(e){ if(e.key==='Escape') close(); });
+})();
+(function(){
+  var el=document.getElementById('ny-count'), v=document.getElementById('ny-count-v');
+  if(!el||!v) return;
+  var end=new Date('2027-01-01T23:59:00+02:00').getTime();
+  function tick(){
+    var ms=end-Date.now();
+    if(ms<=0){ el.classList.add('ended'); v.textContent='انتهى العرض'; return; }
+    var total=Math.floor(ms/60000), d=Math.floor(total/1440), h=Math.floor((total%1440)/60), m=total%60;
+    var parts=[];
+    if(d>0) parts.push(d+' يوم');
+    parts.push(h+' ساعة');
+    parts.push(m+' دقيقة');
+    v.textContent=parts.join(' و ');
+  }
+  tick(); setInterval(tick, 15000);
 })();
 (function(){
   var box=document.getElementById('ny-views'), num=document.getElementById('ny-views-n');
