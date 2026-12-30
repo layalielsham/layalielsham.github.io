@@ -365,6 +365,78 @@ footer .fname{font-family:'Lalezar',cursive;font-size:1.5rem;color:#fff;margin:0
   border:1.5px solid rgba(255,255,255,.6);box-shadow:0 6px 16px rgba(45,8,10,.4);transition:transform .18s ease}
 .tt-badge:hover{transform:translateY(-2px)}
 .tt-badge svg{width:23px;height:23px;fill:#f6e6bd}
+
+/* ================= عروض راس السنة ================= */
+.nyhero{position:relative;border-radius:26px;overflow:hidden;margin:14px 0 6px;min-height:330px;
+  display:flex;align-items:flex-end;border:1.5px solid rgba(216,176,100,.55);
+  box-shadow:0 26px 54px rgba(74,15,18,.30)}
+.nyhero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 42%}
+.nyhero .ov{position:absolute;inset:0;
+  background:linear-gradient(180deg,rgba(35,6,8,.18) 0%,rgba(35,6,8,.62) 48%,rgba(28,5,7,.95) 100%)}
+.nyhero .t{position:relative;z-index:2;width:100%;padding:26px 20px 24px;text-align:center;color:#fff}
+.badge-ny{display:inline-flex;align-items:center;gap:9px;padding:7px 16px;border-radius:999px;
+  background:rgba(216,176,100,.18);border:1px solid rgba(216,176,100,.6);
+  -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+  color:#f6dcae;font-weight:800;font-size:12.5px;letter-spacing:.06em}
+.badge-ny .dt{width:7px;height:7px;border-radius:50%;background:#e8b96a;animation:pulse 2.4s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(232,185,106,.65)}70%{box-shadow:0 0 0 12px rgba(232,185,106,0)}100%{box-shadow:0 0 0 0 rgba(232,185,106,0)}}
+.nyhero h1{font-family:'Lalezar';font-weight:400;margin:12px 0 8px;line-height:1.12;
+  font-size:clamp(32px,9.2vw,56px);color:#fff;text-shadow:0 10px 26px rgba(0,0,0,.5)}
+.nyhero h1 em{font-style:normal;color:#f2c877}
+.nyhero .sub{margin:0;font-size:clamp(13px,3.7vw,16px);font-weight:700;color:#f5e3c6}
+
+.offer{position:relative;border-radius:24px;padding:18px 16px 16px;margin:16px 0;
+  background:linear-gradient(160deg,rgba(255,253,248,.86),rgba(255,246,230,.66));
+  border:1.5px solid rgba(216,176,100,.6);
+  -webkit-backdrop-filter:blur(18px) saturate(150%);backdrop-filter:blur(18px) saturate(150%);
+  box-shadow:0 18px 40px rgba(74,15,18,.13),inset 0 1px 0 rgba(255,255,255,.75);
+  opacity:0;transform:translateY(20px);
+  transition:opacity .75s cubic-bezier(.2,.7,.2,1),transform .75s cubic-bezier(.2,.7,.2,1)}
+.offer.in{opacity:1;transform:none}
+.offer-top{display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.offer-thumb{width:56px;height:56px;border-radius:18px;overflow:hidden;flex:none;
+  border:2px solid rgba(216,176,100,.8);box-shadow:0 8px 18px rgba(74,15,18,.22)}
+.offer-thumb img{width:100%;height:100%;object-fit:cover;display:block}
+.offer-top h2{font-family:'Lalezar';font-weight:400;font-size:25px;color:var(--maroon);margin:0;line-height:1.25}
+.offer-top .sub{font-size:12px;color:var(--muted);font-weight:800;margin-top:3px}
+.oi{display:flex;align-items:center;justify-content:space-between;gap:12px;
+  background:rgba(255,255,255,.66);border:1px solid rgba(216,176,100,.5);border-radius:16px;
+  padding:13px 15px;margin-bottom:9px;transition:transform .25s,box-shadow .25s}
+.oi:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(74,15,18,.13)}
+.oi .n{font-weight:900;font-size:16px;color:var(--ink);line-height:1.4}
+.oi .p{font-family:'Lalezar';font-size:24px;color:var(--maroon);white-space:nowrap;line-height:1}
+.oi .p small{font-family:'Cairo';font-size:11px;font-weight:800;color:var(--muted);margin-inline-start:3px}
+.plus{display:flex;flex-wrap:wrap;gap:7px;margin:12px 0 2px}
+.plus span{font-size:12px;font-weight:800;color:#7a4a12;background:rgba(216,176,100,.24);
+  border:1px solid rgba(216,176,100,.55);border-radius:999px;padding:6px 12px}
+.gift{display:flex;align-items:center;gap:10px;margin-top:12px;padding:12px 14px;border-radius:16px;
+  background:linear-gradient(135deg,rgba(217,116,28,.15),rgba(216,176,100,.2));
+  border:1.5px dashed rgba(217,116,28,.6);color:#7a3c0c;font-weight:900;font-size:14.5px;line-height:1.4}
+.gift svg{width:20px;height:20px;flex:none;fill:#d9741c}
+.offer .btn{width:100%;margin-top:14px;justify-content:center;text-align:center}
+.nyfoot{display:flex;flex-direction:column;gap:10px;margin:6px 0 20px}
+.nyfoot .btn{justify-content:center}
+.nyfoot .btn-ghost{background:rgba(74,15,18,.05);border:1.5px solid rgba(74,15,18,.32);color:var(--maroon);
+  font-weight:900;box-shadow:0 10px 22px rgba(74,15,18,.08)}
+.plus-lbl{width:100%;margin:0 2px 2px;font-size:12px;font-weight:900;color:var(--muted);letter-spacing:.02em}
+.nybanner{display:flex;align-items:center;gap:12px;width:min(760px,100% - 28px);margin:14px auto 0;
+  padding:12px 16px;border-radius:18px;
+  background:linear-gradient(135deg,rgba(217,116,28,.14),rgba(216,176,100,.24));
+  border:1.5px solid rgba(216,176,100,.65);box-shadow:0 12px 26px rgba(74,15,18,.10);
+  transition:transform .25s,box-shadow .25s}
+.nybanner:hover{transform:translateY(-2px);box-shadow:0 16px 34px rgba(74,15,18,.17)}
+.nybanner .nb-ic{width:34px;height:34px;border-radius:12px;display:grid;place-items:center;flex:none;
+  background:linear-gradient(160deg,#d9741c,#b4560f);box-shadow:0 6px 14px rgba(180,86,15,.35)}
+.nybanner .nb-ic svg{width:18px;height:18px;fill:#fff}
+.nybanner .nb-tx{display:flex;flex-direction:column;line-height:1.35}
+.nybanner .nb-tx b{font-size:15px;color:var(--maroon);font-weight:900}
+.nybanner .nb-tx small{font-size:12px;color:var(--muted);font-weight:700}
+.nybanner .nb-go{margin-inline-start:auto;font-size:12.5px;font-weight:900;color:#b4560f;white-space:nowrap}
+.chip.chip-offer{background:linear-gradient(135deg,#d9741c,#b4560f);color:#fff;font-weight:900;
+  border-color:rgba(255,255,255,.35);box-shadow:0 6px 14px rgba(180,86,15,.28)}
+@media(max-width:420px){.oi .n{font-size:15px}.nyhero{min-height:300px}}
+@media(prefers-reduced-motion:reduce){.offer{opacity:1;transform:none;transition:none}.badge-ny .dt{animation:none}}
+
 </style>
 </head>
 <body>
@@ -375,8 +447,7 @@ footer .fname{font-family:'Lalezar',cursive;font-size:1.5rem;color:#fff;margin:0
     <span class="fb-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5 3.66 9.15 8.44 9.94v-7.03H7.9v-2.9h2.54V9.85c0-2.5 1.49-3.89 3.77-3.89 1.09 0 2.23.2 2.23.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.88h2.78l-.44 2.9h-2.34V22c4.78-.79 8.45-4.94 8.45-9.94z"/></svg></span>
     <span class="fb-txt"><b>صفحتنا على فيسبوك</b><small>كل جديد وعروض ليالي الشام أول ما تنزل</small></span>
     <span class="fb-go">تابعنا<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 5.3a1 1 0 0 1 0 1.4L9.4 12l5.3 5.3a1 1 0 1 1-1.4 1.4l-6-6a1 1 0 0 1 0-1.4l6-6a1 1 0 0 1 1.4 0z"/></svg></span>
-  </span>
-    </a>
+  </a>
     <a class="tt-badge" href="https://www.tiktok.com/@layalielsham5" target="_blank" rel="noopener" aria-label="ليالي الشام على تيك توك"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 5.82s.51.5 0 0A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48z"/></svg></a>
   </span>
 </div>
@@ -401,6 +472,7 @@ footer .fname{font-family:'Lalezar',cursive;font-size:1.5rem;color:#fff;margin:0
   <div class="navscroll">
     <div class="navtrack" id="navtrack">
     <span class="set">
+      <a class="chip chip-offer" href="offers.html">عروض راس السنة</a>
       <a class="chip" href="#shawarma">الشاورما</a>
       <a class="chip" href="#broast">البروست</a>
       <a class="chip" href="#wagabat">الوجبات</a>
@@ -410,6 +482,7 @@ footer .fname{font-family:'Lalezar',cursive;font-size:1.5rem;color:#fff;margin:0
       <a class="chip" href="#salads">السلطات والإضافات</a>
     </span>
     <span class="set" aria-hidden="true">
+      <a class="chip chip-offer" href="offers.html">عروض راس السنة</a>
       <a class="chip" href="#shawarma">الشاورما</a>
       <a class="chip" href="#broast">البروست</a>
       <a class="chip" href="#wagabat">الوجبات</a>
@@ -421,6 +494,12 @@ footer .fname{font-family:'Lalezar',cursive;font-size:1.5rem;color:#fff;margin:0
     </div>
   </div>
 </nav>
+<a class="nybanner" href="offers.html">
+  <span class="nb-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.6 6.6L21 11l-6.4 2.4L12 20l-2.6-6.6L3 11l6.4-2.4z"/></svg></span>
+  <span class="nb-tx"><b>عروض راس السنة</b><small>عرض بروست وعرض شاورما · لفترة محدودة</small></span>
+  <span class="nb-go">شوف العروض</span>
+</a>
+
 
 <main class="wrap">
   <div class="how">
