@@ -428,6 +428,20 @@ footer .fname{font-family:'Lalezar',cursive;font-size:1.5rem;color:#fff;margin:0
   backdrop-filter:blur(8px);color:#f6dcae;font-size:11.5px;font-weight:900;border:1px solid rgba(216,176,100,.5)}
 .shot .zoom svg{width:13px;height:13px;fill:#f6dcae}
 .poster{margin-top:16px}
+.cb-fb{animation:fbglow 3.4s ease-in-out infinite}
+@keyframes fbglow{
+  0%,100%{opacity:.72;transform:scale(1);box-shadow:0 0 0 0 rgba(216,176,100,0)}
+  50%{opacity:1;transform:scale(1.07);box-shadow:0 0 20px 5px rgba(216,176,100,.55)}
+}
+.ny-views{display:flex;align-items:center;justify-content:center;gap:9px;margin:0 auto 14px;
+  padding:10px 18px;border-radius:999px;width:max-content;max-width:100%;
+  background:rgba(255,255,255,.62);border:1px solid rgba(216,176,100,.6);
+  -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+  color:var(--maroon);font-weight:800;font-size:12.5px;box-shadow:0 10px 22px rgba(74,15,18,.10)}
+.ny-views[hidden]{display:none}
+.ny-views svg{width:16px;height:16px;fill:#b4560f;flex:none}
+.ny-views b{font-family:'Lalezar';font-weight:400;font-size:19px;color:#b4560f;line-height:1}
+@media(prefers-reduced-motion:reduce){.cb-fb{animation:none;opacity:1}}
 .ny-note{display:flex;align-items:center;justify-content:center;gap:10px;margin:18px 0 6px;
   padding:13px 18px;border-radius:16px;text-align:center;
   background:linear-gradient(135deg,rgba(217,116,28,.18),rgba(216,176,100,.26));
@@ -489,8 +503,8 @@ footer .fname{font-family:'Lalezar',cursive;font-size:1.5rem;color:#fff;margin:0
       <p class="sub">عرض بروست وعرض شاورما من ليالي الشام</p>
     </div>
   </header>
-  <a class="shot poster" href="ny-offer.jpg" target="_blank" rel="noopener" data-lbx aria-label="تكبير بوستر عروض راس السنة">
-    <img src="ny-offer.jpg" alt="بوستر عروض راس السنة من مطعم ليالي الشام - عرض بروست وعرض شاورما" width="1080" height="1080" decoding="async">
+  <a class="shot poster" href="ny-offer-final.jpg" target="_blank" rel="noopener" data-lbx aria-label="تكبير بوستر عروض راس السنة">
+    <img src="ny-offer-final.jpg" alt="بوستر عروض راس السنة من مطعم ليالي الشام - عرض بروست وعرض شاورما" width="1080" height="1080" decoding="async">
     <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 14h-.8l-.3-.3a6.5 6.5 0 1 0-.7.7l.3.3v.8l5 5 1.5-1.5-5-5zm-6 0A4.5 4.5 0 1 1 14 9.5 4.5 4.5 0 0 1 9.5 14z"/><path d="M10 7h-1v2H7v1h2v2h1v-2h2V9h-2z"/></svg> اضغط للتكبير</span>
   </a>
 
@@ -501,7 +515,7 @@ footer .fname{font-family:'Lalezar',cursive;font-size:1.5rem;color:#fff;margin:0
     </div>
     <div class="oi"><span class="n">2 قطع بروست</span><span class="p">80<small>جنيه</small></span></div><div class="oi"><span class="n">3 قطع بروست</span><span class="p">130<small>جنيه</small></span></div>
     <div class="plus"><p class="plus-lbl">ومعاهم</p><span>كاتشب</span><span>كولسلو</span><span>كيزر</span><span>تومية</span></div>
-    <div class="gift"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7h-2.2a3 3 0 0 0-4.6-3.8L12 4.6l-1.2-1.4A3 3 0 0 0 6.2 7H4a1 1 0 0 0-1 1v3h1v9a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-9h1V8a1 1 0 0 0-1-1zM8.6 5.9a1 1 0 0 1 1.5-1.3L12 6.7l1.9-2.1a1 1 0 1 1 1.5 1.3L13.7 8h-3.4zM11 19H6v-8h5zm7 0h-5v-8h5z"/></svg><span>2 كريب + 1 كريب هدية</span></div>
+    <div class="gift"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7h-2.2a3 3 0 0 0-4.6-3.8L12 4.6l-1.2-1.4A3 3 0 0 0 6.2 7H4a1 1 0 0 0-1 1v3h1v9a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1v-9h1V8a1 1 0 0 0-1-1zM8.6 5.9a1 1 0 0 1 1.5-1.3L12 6.7l1.9-2.1a1 1 0 1 1 1.5 1.3L13.7 8h-3.4zM11 19H6v-8h5zm7 0h-5v-8h5z"/></svg><span>2 كريب عليهم كيزر شاورما هدية</span></div>
     <a class="btn btn-order" href="https://wa.me/201133296131?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D8%B9%D8%B1%D8%B6%20%D8%A7%D9%84%D8%A8%D8%B1%D9%88%D8%B3%D8%AA%20%D9%85%D9%86%20%D9%85%D8%B7%D8%B9%D9%85%20%D9%84%D9%8A%D8%A7%D9%84%D9%8A%20%D8%A7%D9%84%D8%B4%D8%A7%D9%85" target="_blank" rel="noopener">اطلب عرض البروست</a>
   </section>
   <div class="ny-note reveal"><span class="dt"></span> العرض لمدة يومين بس</div>
@@ -517,6 +531,10 @@ footer .fname{font-family:'Lalezar',cursive;font-size:1.5rem;color:#fff;margin:0
   </section>
   <div class="nyfoot">
     <a class="btn btn-ghost" href="./">شوف المنيو كامل</a>
+  </div>
+  <div class="ny-views" id="ny-views" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5c-5 0-9 4.5-10 7 1 2.5 5 7 10 7s9-4.5 10-7c-1-2.5-5-7-10-7zm0 11a4 4 0 1 1 0-8 4 4 0 0 1 0 8z"/></svg>
+    <span>زيارات الصفحة</span><b id="ny-views-n">—</b>
   </div>
   <section class="creditbox" aria-label="تصميم وبرمجة">
     <p class="cb-lbl">تصميم وبرمجة المنيو والموقع</p>
@@ -645,6 +663,16 @@ footer .fname{font-family:'Lalezar',cursive;font-size:1.5rem;color:#fff;margin:0
   lb.addEventListener('click', close);
   document.getElementById('lbx-x').addEventListener('click', function(e){e.stopPropagation(); close();});
   document.addEventListener('keydown', function(e){ if(e.key==='Escape') close(); });
+})();
+(function(){
+  var box=document.getElementById('ny-views'), num=document.getElementById('ny-views-n');
+  if(!box||!num) return;
+  fetch('https://abacus.jasoncameron.dev/hit/layalielsham/offers-2027',{cache:'no-store'})
+    .then(function(r){ return r.json(); })
+    .then(function(d){
+      if(d && typeof d.value==='number'){ num.textContent=d.value; box.hidden=false; }
+    })
+    .catch(function(){});
 })();
 (function(){
   var els=document.querySelectorAll('.reveal');
