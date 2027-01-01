@@ -1061,6 +1061,8 @@ fetch('https://abacus.jasoncameron.dev/hit/layalielsham/site-visits',{cache:'no-
   background:radial-gradient(120% 90% at 50% 38%,#5a1216 0%,#3c0b0f 46%,#1d0507 100%);
   opacity:1;transition:opacity .6s ease,visibility .6s}
 #lysplash.out{opacity:0;visibility:hidden}
+#lysplash{animation:lyGuard .01s linear 3.4s forwards}
+@keyframes lyGuard{to{opacity:0;visibility:hidden;pointer-events:none}}
 html.ly-lock,html.ly-lock body{overflow:hidden!important}
 .ly-box{display:flex;flex-direction:column;align-items:center;padding:0 22px;width:100%;max-width:520px}
 .ly-eyebrow{margin:0 0 12px;font-family:'Cairo',sans-serif;font-size:12.5px;font-weight:800;letter-spacing:.02em;
@@ -1105,9 +1107,10 @@ html.ly-lock,html.ly-lock body{overflow:hidden!important}
 <script>/* ly: opening splash driver - draws the logo once per visit, never blocks the menu */
 (function(){
   var KEY='lySplash1';
-  try{ if(sessionStorage.getItem(KEY)) return; }catch(e){}
-  if(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   var el=document.getElementById('lysplash'); if(!el) return;
+  function kill(){ if(el&&el.parentNode) el.parentNode.removeChild(el); }
+  try{ if(sessionStorage.getItem(KEY)){ kill(); return; } }catch(e){}
+  if(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches){ kill(); return; }
   try{ sessionStorage.setItem(KEY,'1'); }catch(e){}
   var html=document.documentElement; html.classList.add('ly-lock');
     var strokes=[].slice.call(el.querySelectorAll('.ly-svg .s path'));
