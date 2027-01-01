@@ -1056,5 +1056,87 @@ fetch('https://abacus.jasoncameron.dev/hit/layalielsham/site-visits',{cache:'no-
   size(); start();
 })();
 </script>
+<style>/* ly: opening splash (logo draws itself, then the menu takes over) */
+#lysplash{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;
+  background:radial-gradient(120% 90% at 50% 38%,#5a1216 0%,#3c0b0f 46%,#1d0507 100%);
+  opacity:1;transition:opacity .6s ease,visibility .6s}
+#lysplash.out{opacity:0;visibility:hidden}
+html.ly-lock,html.ly-lock body{overflow:hidden!important}
+.ly-box{display:flex;flex-direction:column;align-items:center;padding:0 22px;width:100%;max-width:520px}
+.ly-eyebrow{margin:0 0 12px;font-family:'Cairo',sans-serif;font-size:12.5px;font-weight:800;letter-spacing:.02em;
+  color:rgba(216,176,100,.85);animation:lyFade .55s ease .1s both}
+@keyframes lyFade{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:none}}
+.ly-svg{width:min(78vw,410px);height:auto;display:block;overflow:visible}
+.ly-svg .s path{fill:rgba(239,212,154,0);stroke:#d8b064;stroke-width:17;stroke-linecap:round;stroke-linejoin:round;
+  transition:fill .5s ease}
+#lysplash.inked .ly-svg .s path{fill:#efd49a}
+.ly-rule{position:relative;width:min(78vw,410px);height:1px;margin:16px 0 0;
+  background:linear-gradient(90deg,rgba(216,176,100,0),rgba(216,176,100,.75),rgba(216,176,100,0));
+  transform-origin:center;animation:lyRule .85s cubic-bezier(.22,.8,.25,1) .3s both}
+@keyframes lyRule{from{transform:scaleX(.1);opacity:.4}to{transform:scaleX(1);opacity:1}}
+.ly-load{width:74px;height:2px;margin-top:20px;border-radius:2px;background:rgba(253,244,227,.13);overflow:hidden}
+.ly-load i{display:block;height:100%;width:0;border-radius:2px;
+  background:linear-gradient(90deg,rgba(216,176,100,.45),#e8c681);
+  animation:lyLoad 2.1s cubic-bezier(.28,.72,.4,1) .1s both}
+@keyframes lyLoad{from{width:6%}to{width:100%}}
+@media (prefers-reduced-motion: reduce){#lysplash{display:none}}
+</style>
+<div id="lysplash" aria-hidden="true">
+  <div class="ly-box">
+    <p class="ly-eyebrow">&#1605;&#1591;&#1593;&#1605;</p>
+    <svg class="ly-svg" viewBox="-30 -716 4147 1247" role="img" aria-label="ليالي الشام">
+      <g class="s">
+      <path d="M500.0 -173.0Q500.0 -119.0 487.0 -85.5Q474.0 -52.0 446.0 -33.0Q419.0 -14.0 377.0 -6.0Q335.0 2.0 270.0 2.0Q232.0 2.0 185.0 -1.0Q187.0 70.0 196.5 141.0Q206.0 212.0 219.0 262.0Q197.0 274.0 150.5 281.5Q104.0 289.0 61.0 289.0L56.0 285.0Q30.0 163.0 30.0 31.0Q30.0 -22.0 34.0 -61.0Q41.0 -95.0 70.0 -135.0Q99.0 -175.0 128.0 -184.0L168.0 -182.0Q167.0 -188.0 167.0 -200.0Q167.0 -241.0 187.5 -282.5Q208.0 -324.0 249.0 -352.0Q290.0 -380.0 348.0 -380.0Q423.0 -380.0 461.5 -323.5Q500.0 -267.0 500.0 -173.0ZM420.0 -189.0Q417.0 -202.0 398.5 -212.5Q380.0 -223.0 351.0 -223.0Q323.0 -223.0 296.5 -213.0Q270.0 -203.0 261.0 -177.0Q291.0 -172.0 326.0 -172.0Q360.0 -172.0 387.5 -177.0Q415.0 -182.0 420.0 -189.0Z"/>
+      <path d="M801.0 -93.0Q801.0 -45.0 795.0 -22.5Q789.0 0.0 774.0 0.0Q719.0 0.0 667.5 -7.0Q616.0 -14.0 581.0 -29.0Q572.0 -65.0 566.0 -354.0L560.0 -557.0L721.0 -566.0Q730.0 -417.0 730.0 -292.0Q730.0 -254.0 728.0 -190.0Q753.0 -186.0 774.0 -186.0Q790.0 -186.0 795.5 -163.0Q801.0 -140.0 801.0 -93.0Z"/>
+      <path d="M1524.0 -93.0Q1524.0 -45.0 1518.0 -22.5Q1512.0 0.0 1497.0 0.0Q1407.0 0.0 1368.0 -60.0H1359.0Q1344.0 -31.0 1320.5 -15.5Q1297.0 0.0 1271.0 0.0Q1244.0 0.0 1219.0 -15.5Q1194.0 -31.0 1179.0 -60.0H1170.0Q1147.0 -31.0 1112.5 -15.5Q1078.0 0.0 1039.0 0.0Q1000.0 0.0 966.0 -15.0Q932.0 -30.0 909.0 -60.0H900.0Q878.0 -33.0 844.5 -16.5Q811.0 0.0 774.0 0.0Q759.0 0.0 753.0 -22.5Q747.0 -45.0 747.0 -93.0Q747.0 -140.0 752.5 -163.0Q758.0 -186.0 774.0 -186.0Q883.0 -186.0 897.0 -294.0H980.0Q984.0 -231.0 1002.0 -205.5Q1020.0 -180.0 1052.0 -180.0Q1096.0 -180.0 1117.5 -212.5Q1139.0 -245.0 1151.0 -292.0L1235.0 -279.0Q1234.0 -271.0 1234.0 -257.0Q1234.0 -220.0 1247.5 -201.0Q1261.0 -182.0 1283.0 -182.0Q1335.0 -182.0 1340.0 -294.0H1424.0Q1424.0 -251.0 1428.0 -229.5Q1432.0 -208.0 1447.5 -197.0Q1463.0 -186.0 1497.0 -186.0Q1513.0 -186.0 1518.5 -163.0Q1524.0 -140.0 1524.0 -93.0ZM1065.0 -570.0Q1068.0 -582.0 1080.0 -603.0Q1092.0 -624.0 1106.5 -640.0Q1121.0 -656.0 1132.0 -656.0Q1148.0 -656.0 1180.5 -633.0Q1213.0 -610.0 1216.0 -597.0Q1218.0 -583.0 1195.0 -550.0Q1172.0 -517.0 1156.0 -506.0Q1138.0 -514.0 1108.0 -535.0Q1078.0 -556.0 1065.0 -570.0ZM1239.0 -362.0Q1222.0 -369.0 1193.0 -388.5Q1164.0 -408.0 1148.0 -424.0Q1138.0 -406.0 1122.0 -387.5Q1106.0 -369.0 1096.0 -362.0Q1077.0 -370.0 1045.5 -392.0Q1014.0 -414.0 1001.0 -429.0Q1006.0 -449.0 1029.5 -482.5Q1053.0 -516.0 1069.0 -519.0Q1083.0 -522.0 1116.5 -499.0Q1150.0 -476.0 1158.0 -460.0Q1171.0 -484.0 1187.0 -501.5Q1203.0 -519.0 1215.0 -519.0Q1232.0 -519.0 1265.5 -494.5Q1299.0 -470.0 1302.0 -456.0Q1304.0 -441.0 1280.0 -407.0Q1256.0 -373.0 1239.0 -362.0Z"/>
+      <path d="M1752.0 -223.0Q1752.0 -164.0 1743.0 -115.0Q1734.0 -66.0 1711.0 -25.0Q1642.0 -3.0 1497.0 0.0Q1482.0 0.0 1476.0 -22.5Q1470.0 -45.0 1470.0 -93.0Q1470.0 -140.0 1475.5 -163.0Q1481.0 -186.0 1497.0 -186.0Q1563.0 -186.0 1608.0 -190.0Q1606.0 -250.0 1598.5 -333.0Q1591.0 -416.0 1583.0 -498.0L1577.0 -557.0L1738.0 -566.0Q1752.0 -332.0 1752.0 -223.0Z"/>
+      <path d="M1829.0 -2.0Q1834.0 -82.0 1834.0 -168.0Q1834.0 -329.0 1822.0 -557.0L1984.0 -566.0Q1997.0 -374.0 1997.0 -202.0Q1997.0 -93.0 1993.0 -25.0Q1972.0 -13.0 1926.0 -5.5Q1880.0 2.0 1835.0 3.0Z"/>
+      <path d="M2899.0 -93.0Q2899.0 -45.0 2893.0 -22.5Q2887.0 0.0 2872.0 0.0Q2845.0 0.0 2808.0 -10.0L2805.0 -8.0Q2807.0 71.0 2797.0 122.0Q2721.0 185.0 2630.0 224.0Q2539.0 263.0 2451.0 263.0Q2347.0 263.0 2282.0 206.0Q2217.0 149.0 2217.0 36.0Q2217.0 -18.0 2233.0 -89.0Q2249.0 -160.0 2281.0 -238.0L2419.0 -193.0Q2380.0 -82.0 2380.0 -18.0Q2380.0 32.0 2404.5 57.0Q2429.0 82.0 2475.0 82.0Q2550.0 82.0 2673.0 16.0Q2644.0 -10.0 2607.0 -33.0Q2562.0 -61.0 2522.0 -82.0L2571.0 -214.0Q2649.0 -198.0 2711.0 -193.0Q2790.0 -186.0 2872.0 -186.0Q2888.0 -186.0 2893.5 -163.0Q2899.0 -140.0 2899.0 -93.0ZM2571.0 471.0Q2552.0 463.0 2523.0 443.5Q2494.0 424.0 2480.0 408.0Q2470.0 426.0 2454.0 445.0Q2438.0 464.0 2428.0 471.0Q2408.0 462.0 2377.0 440.5Q2346.0 419.0 2333.0 404.0Q2339.0 383.0 2363.0 348.0Q2387.0 313.0 2403.0 313.0Q2419.0 313.0 2451.0 335.5Q2483.0 358.0 2490.0 373.0Q2504.0 348.0 2519.0 330.5Q2534.0 313.0 2546.0 313.0Q2562.0 313.0 2596.5 337.5Q2631.0 362.0 2634.0 376.0Q2636.0 391.0 2612.0 425.0Q2588.0 459.0 2571.0 471.0Z"/>
+      <path d="M3127.0 -223.0Q3127.0 -164.0 3118.0 -115.0Q3109.0 -66.0 3086.0 -25.0Q3017.0 -3.0 2872.0 0.0Q2857.0 0.0 2851.0 -22.5Q2845.0 -45.0 2845.0 -93.0Q2845.0 -140.0 2850.5 -163.0Q2856.0 -186.0 2872.0 -186.0Q2938.0 -186.0 2983.0 -190.0Q2981.0 -250.0 2973.5 -333.0Q2966.0 -416.0 2958.0 -498.0L2952.0 -557.0L3113.0 -566.0Q3127.0 -332.0 3127.0 -223.0Z"/>
+      <path d="M3438.0 -93.0Q3438.0 -45.0 3432.0 -22.5Q3426.0 0.0 3411.0 0.0Q3356.0 0.0 3304.5 -7.0Q3253.0 -14.0 3218.0 -29.0Q3209.0 -65.0 3203.0 -354.0L3197.0 -557.0L3358.0 -566.0Q3367.0 -417.0 3367.0 -292.0Q3367.0 -254.0 3365.0 -190.0Q3390.0 -186.0 3411.0 -186.0Q3427.0 -186.0 3432.5 -163.0Q3438.0 -140.0 3438.0 -93.0Z"/>
+      <path d="M3829.0 -93.0Q3829.0 -45.0 3823.0 -22.5Q3817.0 0.0 3802.0 0.0Q3700.0 0.0 3647.0 -70.0H3638.0Q3617.0 -40.0 3579.0 -25.0Q3542.0 -10.0 3506.0 -5.0Q3470.0 0.0 3411.0 0.0Q3396.0 0.0 3390.0 -22.5Q3384.0 -45.0 3384.0 -93.0Q3384.0 -140.0 3389.5 -163.0Q3395.0 -186.0 3411.0 -186.0Q3466.0 -186.0 3503.0 -193.0Q3540.0 -200.0 3570.0 -223.0Q3600.0 -246.0 3619.0 -292.0L3703.0 -279.0Q3702.0 -271.0 3702.0 -257.0Q3702.0 -215.0 3724.0 -200.5Q3746.0 -186.0 3802.0 -186.0Q3818.0 -186.0 3823.5 -163.0Q3829.0 -140.0 3829.0 -93.0ZM3649.0 228.0Q3630.0 220.0 3601.0 200.5Q3572.0 181.0 3558.0 165.0Q3548.0 183.0 3532.0 202.0Q3516.0 221.0 3506.0 228.0Q3486.0 219.0 3455.0 197.5Q3424.0 176.0 3411.0 161.0Q3417.0 140.0 3441.0 105.0Q3465.0 70.0 3481.0 70.0Q3497.0 70.0 3529.0 92.5Q3561.0 115.0 3568.0 130.0Q3582.0 105.0 3597.0 87.5Q3612.0 70.0 3624.0 70.0Q3640.0 70.0 3674.5 94.5Q3709.0 119.0 3712.0 133.0Q3714.0 148.0 3690.0 182.0Q3666.0 216.0 3649.0 228.0Z"/>
+      <path d="M4057.0 -223.0Q4057.0 -164.0 4048.0 -115.0Q4039.0 -66.0 4016.0 -25.0Q3947.0 -3.0 3802.0 0.0Q3787.0 0.0 3781.0 -22.5Q3775.0 -45.0 3775.0 -93.0Q3775.0 -140.0 3780.5 -163.0Q3786.0 -186.0 3802.0 -186.0Q3868.0 -186.0 3913.0 -190.0Q3911.0 -250.0 3903.5 -333.0Q3896.0 -416.0 3888.0 -498.0L3882.0 -557.0L4043.0 -566.0Q4057.0 -332.0 4057.0 -223.0Z"/>
+      </g>
+    </svg>
+    <div class="ly-rule"></div>
+    <div class="ly-load"><i></i></div>
+  </div>
+</div>
+<script>/* ly: opening splash driver - draws the logo once per visit, never blocks the menu */
+(function(){
+  var KEY='lySplash1';
+  try{ if(sessionStorage.getItem(KEY)) return; }catch(e){}
+  if(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var el=document.getElementById('lysplash'); if(!el) return;
+  try{ sessionStorage.setItem(KEY,'1'); }catch(e){}
+  var html=document.documentElement; html.classList.add('ly-lock');
+    var strokes=[].slice.call(el.querySelectorAll('.ly-svg .s path'));
+  strokes.forEach(function(p,i){
+    var L=p.getTotalLength();
+    p.style.strokeDasharray=L+' '+L; p.style.strokeDashoffset=L;
+    p.style.transition='stroke-dashoffset .46s cubic-bezier(.4,.1,.3,1) '+(0.12+i*0.085)+'s';
+  });
+  requestAnimationFrame(function(){ requestAnimationFrame(function(){
+    strokes.forEach(function(p){ p.style.strokeDashoffset=0; });
+  });});
+  var inkAt = 120 + strokes.length*85 + 300;
+  setTimeout(function(){ el.classList.add('inked'); }, inkAt);
+  var finished=false;
+  function done(){
+    if(finished) return; finished=true;
+    el.classList.add('out');
+    html.classList.remove('ly-lock');
+    setTimeout(function(){ if(el.parentNode) el.parentNode.removeChild(el); },700);
+  }
+  var MIN=2150, MAX=2650, t0=Date.now();
+  setTimeout(function(){
+    if(document.readyState==='complete'){ done(); return; }
+    var left=Math.max(0,MIN-(Date.now()-t0));
+    setTimeout(done,left);
+    setTimeout(done,MAX);
+  }, MIN);
+  setTimeout(done, MAX+500);
+})();
+</script>
 </body>
 </html>
